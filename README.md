@@ -2,7 +2,7 @@
 
 一个会随四季变化的输入框。顶边会积雪、长草、蓄水、堆落叶，都能用鼠标玩。
 
-**在线玩：https://linanbang.github.io/four-seasons-input/**
+**在线玩：https://lucas-tinkers.github.io/four-seasons-input/**
 
 | 春 | 夏 |
 |---|---|
